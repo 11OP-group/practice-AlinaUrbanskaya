@@ -1,0 +1,10 @@
+first_word = input("Введите первое слово: ")
+second_word = input("Введите второе слово: ")
+
+frst = set(first_word)
+scnd = set(second_word)
+
+print(f"Буквы в обоих словах: {frst.intersection(scnd)}")
+print(f"Буквы только в первом слове: {frst.difference(scnd)}")
+print(f"Буквы только во втором слове: {scnd.difference(frst)}")
+print(f"Все буквы: {frst.union(scnd)}")
