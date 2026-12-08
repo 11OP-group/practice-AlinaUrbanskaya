@@ -1,0 +1,12 @@
+win = {'Python', 'SQL', 'Git', 'Docker'}
+
+first = {'Python', 'SQL', 'Git', 'Docker', 'Kubernetes'}
+second = {'Python', 'SQL', 'JavaScript'}
+third = {'Python', 'SQL', 'Git', 'HTML/CSS'}
+
+candidates = [first, second, third]
+for i in range(3):
+    print(f"\n======= Кандидат {i+1} =======")
+    print(f"а) Есть ли все требуемые навыки: {win.issubset(candidates[i])}")
+    print(f"б) Какие требуемые отсутствуют: {win.difference(candidates[i])}")
+    print(f"в) Какие дополнительные есть: {candidates[i].difference(win)}")
