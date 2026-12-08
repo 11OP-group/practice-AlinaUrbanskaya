@@ -1,0 +1,10 @@
+group_1 = {'Иван', 'Мария', 'Пётр', 'Сергей', 'Анна'}
+group_2 = {'Мария', 'Анна', 'Дмитрий', 'Елена', 'Сергей'}
+
+print(f"а) Студентов в обоих группах: {len(group_1.intersection(group_2))}")
+print(f"б) Студентов только в первой группе: {len(group_1.difference(group_2))}")
+print(f"в) Студентов только во второй группе: {len(group_2.difference(group_1))}")
+group_3 = group_2.union(group_1)
+print(f"г) Всех студентов, которые есть хотя бы в одной группе: {len(group_3)}")
+group_4 = group_1.symmetric_difference(group_2)
+print(f"д) Студентов, которые есть ТОЛЬКО В ОДНОЙ группе (но не в обеих): {len(group_4)}")
