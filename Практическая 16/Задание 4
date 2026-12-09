@@ -1,0 +1,6 @@
+CRY = {'Bond', 'Smith', 'Hunt'}
+MI_6 = {'Bond', 'Power', 'Hunt'}
+KGB = {'Petrov', 'Hunt', 'Ivanov'}
+
+result = (CRY & MI_6) - KGB
+print(' '.join(sorted(result, reverse=True)))
