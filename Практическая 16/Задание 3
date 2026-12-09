@@ -1,0 +1,8 @@
+a = {'data.db', 'image.png', 'log.txt'}
+a_sort = ' '.join(sorted(a))
+
+b = {'image.png', 'script.py', 'data.db'}
+b_sort = ' '.join(sorted(b))
+
+print(f"Общие: {' '.join(a & b)}")
+print(f"Потерянные: {' '.join(a - b)}")
