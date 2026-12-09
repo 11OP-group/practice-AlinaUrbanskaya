@@ -1,0 +1,9 @@
+allowed = [int(x) for x in input("Введите разрешённые ID: ").split()]
+incoming = [int(x) for x in input("Введите входящие ID: ").split()]
+
+for i in incoming:
+    if i in allowed:
+        print("OK")
+    else:
+        allowed.append(i)
+        print("ADDED")
