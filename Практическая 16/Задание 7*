@@ -1,0 +1,16 @@
+start = (2,2)
+distances = []
+points = {(1, 1), (5, 5), (0, 3)}
+
+dist_max = 1000000000000
+best_point = None
+
+for point in points:
+    x,y = point
+    dist = abs(start[0] - x) + abs(start[1] - y)
+
+    if dist < dist_max:
+        dist_max = dist
+        best_point = point
+
+print(best_point)
